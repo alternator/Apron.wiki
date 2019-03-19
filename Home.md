@@ -19,6 +19,11 @@ Packageフォルダにあるmanifest.jsonのdependenciesにあるパッケージ
 ```
 
 # How To Use
+## Example 
+Project ViewのPackages以下に、"jp.ickx.apron/Example"フォルダ内にunitypackageがあるのでインポートしてください。
+(MainSceneSetCatalogが複数になってしまった場合は片方を削除するひつようがあります)
+
+Mission01_Phase01, Mission01_Phase02などのSceneがSceneSet化されているので、EditorやRuntimeでのロードを試すことができます。
 
 ## SceneSetCatalogの準備
 SceneSetはSceneSetCatalogというScriptableObjectに保存されます。  
